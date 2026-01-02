@@ -109,4 +109,4 @@ Challenge 5: Responsive grid layouts
 Making cards look good from 1 column to 5 columns. I used CSS Grid's auto-fill and minmax features which automatically adjust the number of columns based on available space, maintaining a minimum card width of 150-250px.
 
 👤 Author
-B. Jagath SingH
+B. Jagath Singh
